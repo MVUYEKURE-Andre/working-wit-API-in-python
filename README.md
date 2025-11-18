@@ -1,2 +1,2 @@
-# working-wit-API-in-python
-endpoints in python
+# working-with-API-in-python
+endpoints in Python
